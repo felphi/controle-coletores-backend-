@@ -1,10 +1,11 @@
 import sql from "mssql"
 
+//banco fictiocio - necessario alterar para propria necessidade
 const connect = {
-    user: "sistema",
+    user: "master",
     password: "sql@2000",
     database: "APOIO",
-    server: "10.10.0.43",
+    server: "localhost",
     options: {
          trustServerCertificate: true
     }
@@ -23,5 +24,6 @@ const connection = async () => {
         console.log(err)
     }
 }
+
 
 export default connection
